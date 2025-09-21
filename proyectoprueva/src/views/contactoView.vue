@@ -8,6 +8,8 @@
 
             <label for="">Apellido</label>
             <input type="text">
+
+            <button type="submit">Enviar</button>
         </form>
     </center>
   </div>
